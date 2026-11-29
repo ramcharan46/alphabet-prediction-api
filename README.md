@@ -1,4 +1,4 @@
-# Alphabet Prediction API
+# Alphabet Prediction API — PRO-C125
 
 A Flask endpoint accepts a handwritten character image as the multipart field `alphabet` at `POST /predict_alphabet`. The classifier loads bundled arrays and labels and uses logistic regression.
 
